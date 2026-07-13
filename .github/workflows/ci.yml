@@ -1,0 +1,51 @@
+name: CI
+
+# Runs on every push and PR targeting main — catches type errors, lint
+# violations, and build failures before they reach production. This is
+# a required check, not a deploy step: Vercel's own GitHub integration
+# handles preview/production deploys separately (see docs/DEPLOYMENT.md).
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Cancel superseded runs on the same branch/PR to save CI minutes.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Type Check, Lint & Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check
+        run: npm run type-check
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Verify production build
+        run: npm run build
+        env:
+          # Dummy values so the build succeeds without real secrets —
+          # NEXT_PUBLIC_* vars are inlined at build time, so the build
+          # step needs *something* present even if it's never called.
+          # Real values are injected by Vercel at deploy time instead.
+          NEXT_PUBLIC_SITE_URL: https://maghau.com.np
+          NEXT_PUBLIC_SUPABASE_URL: https://placeholder.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: placeholder-anon-key

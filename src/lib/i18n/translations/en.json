@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Home",
+    "categories": "Categories",
+    "becomeRider": "Become a Rider",
+    "partnerWithUs": "Partner With Us",
+    "contact": "Contact",
+    "downloadApp": "Download App"
+  },
+  "hero": {
+    "eyebrow": "Now launching in Bharatpur, Chitwan",
+    "titleLine1": "Everything You Need,",
+    "titleLine2": "Delivered Faster.",
+    "subtitle": "MAGHAU is Nepal's quick-commerce platform delivering groceries and daily essentials in minutes.",
+    "downloadApp": "Download App",
+    "becomeRider": "Become a Rider",
+    "deliveryTimeSuffix": "average delivery time"
+  },
+  "common": {
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "viewAll": "View all",
+    "search": "Search",
+    "seeAllResultsFor": "See all results for",
+    "loading": "Loading...",
+    "tryAgain": "Try Again",
+    "backToDashboard": "Back to Dashboard",
+    "backToHome": "Back to Home",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "close": "Close",
+    "outOfStock": "Out of stock",
+    "inCart": "In cart",
+    "comingSoon": "Coming soon"
+  },
+  "nav_footer": {
+    "company": "Company",
+    "legal": "Legal",
+    "contact": "Contact",
+    "aboutUs": "About Us",
+    "careers": "Careers",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "refundPolicy": "Refund Policy",
+    "allRightsReserved": "All rights reserved."
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptyDescription": "Add items from the dashboard to see them here.",
+    "startShopping": "Start Shopping",
+    "subtotal": "Subtotal",
+    "deliveryFee": "Delivery fee",
+    "platformFee": "Platform fee",
+    "couponDiscount": "Coupon discount",
+    "taxesPlaceholder": "Taxes (placeholder)",
+    "grandTotal": "Grand Total",
+    "checkoutComingSoon": "Checkout (coming soon)"
+  },
+  "orders": {
+    "title": "Your Orders",
+    "searchPlaceholder": "Search by order ID or product name",
+    "filterAll": "All",
+    "filterActive": "Active",
+    "filterDelivered": "Delivered",
+    "filterCancelled": "Cancelled",
+    "viewDetails": "View Details",
+    "reorder": "Reorder",
+    "cancelOrder": "Cancel Order",
+    "rateOrder": "Rate Order"
+  },
+  "account": {
+    "title": "Your Account",
+    "subtitle": "Manage your orders and preferences",
+    "yourOrders": "Your Orders",
+    "yourCart": "Your Cart",
+    "favorites": "Favorites",
+    "notifications": "Notifications"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "गृहपृष्ठ",
+    "categories": "श्रेणीहरू",
+    "becomeRider": "राइडर बन्नुहोस्",
+    "partnerWithUs": "हामीसँग साझेदार बन्नुहोस्",
+    "contact": "सम्पर्क",
+    "downloadApp": "एप डाउनलोड गर्नुहोस्"
+  },
+  "hero": {
+    "eyebrow": "अब भरतपुर, चितवनमा सुरु हुँदैछ",
+    "titleLine1": "तपाईंलाई चाहिने सबै थोक,",
+    "titleLine2": "छिटो डेलिभरी।",
+    "subtitle": "MAGHAU नेपालको क्विक-कमर्स प्लेटफर्म हो, जसले किराना र दैनिक आवश्यक सामानहरू मिनेटमै डेलिभर गर्छ।",
+    "downloadApp": "एप डाउनलोड गर्नुहोस्",
+    "becomeRider": "राइडर बन्नुहोस्",
+    "deliveryTimeSuffix": "औसत डेलिभरी समय"
+  },
+  "common": {
+    "addToCart": "कार्टमा थप्नुहोस्",
+    "buyNow": "अहिले किन्नुहोस्",
+    "viewAll": "सबै हेर्नुहोस्",
+    "search": "खोज्नुहोस्",
+    "seeAllResultsFor": "यसका लागि सबै नतिजा हेर्नुहोस्",
+    "loading": "लोड हुँदैछ...",
+    "tryAgain": "फेरि प्रयास गर्नुहोस्",
+    "backToDashboard": "ड्यासबोर्डमा फर्कनुहोस्",
+    "backToHome": "गृहपृष्ठमा फर्कनुहोस्",
+    "cancel": "रद्द गर्नुहोस्",
+    "confirm": "पुष्टि गर्नुहोस्",
+    "save": "सेभ गर्नुहोस्",
+    "close": "बन्द गर्नुहोस्",
+    "outOfStock": "स्टकमा छैन",
+    "inCart": "कार्टमा छ",
+    "comingSoon": "चाँडै आउँदैछ"
+  },
+  "nav_footer": {
+    "company": "कम्पनी",
+    "legal": "कानूनी",
+    "contact": "सम्पर्क",
+    "aboutUs": "हाम्रो बारे",
+    "careers": "जागिर",
+    "termsOfService": "सेवाका सर्तहरू",
+    "privacyPolicy": "गोपनीयता नीति",
+    "refundPolicy": "फिर्ता नीति",
+    "allRightsReserved": "सर्वाधिकार सुरक्षित।"
+  },
+  "cart": {
+    "title": "तपाईंको कार्ट",
+    "empty": "तपाईंको कार्ट खाली छ",
+    "emptyDescription": "ड्यासबोर्डबाट सामान थपेर यहाँ हेर्नुहोस्।",
+    "startShopping": "किनमेल सुरु गर्नुहोस्",
+    "subtotal": "उप-जम्मा",
+    "deliveryFee": "डेलिभरी शुल्क",
+    "platformFee": "प्लेटफर्म शुल्क",
+    "couponDiscount": "कुपन छुट",
+    "taxesPlaceholder": "कर (अस्थायी)",
+    "grandTotal": "कुल जम्मा",
+    "checkoutComingSoon": "चेकआउट (चाँडै आउँदैछ)"
+  },
+  "orders": {
+    "title": "तपाईंका अर्डरहरू",
+    "searchPlaceholder": "अर्डर ID वा उत्पादनको नामबाट खोज्नुहोस्",
+    "filterAll": "सबै",
+    "filterActive": "सक्रिय",
+    "filterDelivered": "डेलिभर भयो",
+    "filterCancelled": "रद्द भयो",
+    "viewDetails": "विवरण हेर्नुहोस्",
+    "reorder": "फेरि अर्डर गर्नुहोस्",
+    "cancelOrder": "अर्डर रद्द गर्नुहोस्",
+    "rateOrder": "अर्डर मूल्याङ्कन गर्नुहोस्"
+  },
+  "account": {
+    "title": "तपाईंको खाता",
+    "subtitle": "आफ्ना अर्डर र प्राथमिकताहरू व्यवस्थापन गर्नुहोस्",
+    "yourOrders": "तपाईंका अर्डरहरू",
+    "yourCart": "तपाईंको कार्ट",
+    "favorites": "मनपर्ने",
+    "notifications": "सूचनाहरू"
+  }
+}
